@@ -18,5 +18,13 @@ Another important goal is to build a strong GitHub portfolio that highlights my 
   - Exploring new foods, movies, and TV shows  
   - Caring for indoor plants, including a 9-foot fiddle leaf fig I’ve had for 8 years  
 
+## Files in This Project
+- `index.html` – main webpage file  
+- `style.css` – stylesheet for the website  
+- `README.md` – project description file  
+
+## Future Plans
+I plan to keep improving this portfolio by adding more projects and updating the design as I learn new skills.
+
 ## GitHub
 Check out more of my work on my [GitHub Profile](https://github.com/jason-lohoefer).
